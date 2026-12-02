@@ -1,0 +1,70 @@
+{
+  "brand": "Khanh Dev",
+  "nav": { "products": "Sản phẩm", "services": "Dịch vụ", "projects": "Dự án", "about": "Giới thiệu", "contact": "Liên hệ", "quote": "Báo giá" },
+  "home": {
+    "title": "Mình làm website cho bạn, hoặc bạn mua mẫu có sẵn.",
+    "sub": "Dịch vụ làm web theo yêu cầu và template, source code dùng được ngay. Có demo trực tiếp.",
+    "ctaQuote": "Nhận báo giá",
+    "ctaProducts": "Xem sản phẩm",
+    "featured": "Sản phẩm nổi bật",
+    "process": "Quy trình làm việc",
+    "steps": ["Tư vấn", "Báo giá", "Đặt cọc", "Thực hiện", "Bàn giao và bảo hành"]
+  },
+  "about": {
+    "title": "Giới thiệu",
+    "body": "Mình là lập trình viên web. Mình làm giao diện gọn, nhanh và dễ dùng. (Cập nhật câu chuyện, kỹ năng và ảnh của bạn tại đây.)"
+  },
+  "services": {
+    "title": "Dịch vụ làm web",
+    "from": "Từ",
+    "custom": "Báo giá theo yêu cầu",
+    "items": [
+      { "name": "Landing page", "desc": "Một trang giới thiệu sản phẩm hoặc dịch vụ, tải nhanh, đẹp trên điện thoại.", "price": "X đồng" },
+      { "name": "Web giới thiệu doanh nghiệp", "desc": "Nhiều trang, có form liên hệ, chuẩn SEO cơ bản.", "price": "Y đồng" },
+      { "name": "Web bán hàng, tính năng riêng", "desc": "Giỏ hàng, thanh toán, quản trị theo nhu cầu.", "price": null }
+    ]
+  },
+  "projects": { "title": "Dự án", "empty": "Các dự án đã làm sẽ được thêm vào đây." },
+  "products": {
+    "title": "Sản phẩm có sẵn",
+    "demo": "Xem demo",
+    "buy": "Mua qua Zalo",
+    "license": "Giấy phép",
+    "standard": "Standard (1 website)",
+    "extended": "Extended (nhiều website)",
+    "back": "Tất cả sản phẩm"
+  },
+  "contact": { "title": "Liên hệ", "sub": "Nhắn Zalo hoặc gửi biểu mẫu, mình phản hồi trong giờ làm việc." },
+  "quote": { "title": "Yêu cầu báo giá", "sub": "Mô tả ngắn gọn, mình sẽ báo giá và hẹn trao đổi." },
+  "form": {
+    "name": "Họ tên",
+    "email": "Email",
+    "type": "Loại website",
+    "types": ["Landing page", "Web giới thiệu", "Web bán hàng", "Khác"],
+    "budget": "Ngân sách dự kiến",
+    "message": "Nội dung",
+    "send": "Gửi",
+    "ok": "Đã gửi. Mình sẽ liên hệ sớm.",
+    "err": "Gửi chưa được, vui lòng kiểm tra thông tin và thử lại."
+  },
+  "license": {
+    "title": "Giấy phép sử dụng",
+    "items": [
+      "Standard: dùng cho 1 website của chính bạn.",
+      "Extended: dùng cho nhiều website, hoặc làm web cho khách của bạn.",
+      "Được sửa và tùy biến. Không được bán lại, chia sẻ lại hay đăng lại source gốc.",
+      "Bản quyền vẫn thuộc về tác giả. Có file LICENSE trong gói tải về."
+    ]
+  },
+  "refund": {
+    "title": "Hoàn tiền và hỗ trợ",
+    "items": [
+      "Hỗ trợ lỗi của sản phẩm trong 30 ngày sau khi mua.",
+      "Sản phẩm số đã tải về không hoàn tiền.",
+      "Hoàn tiền nếu sản phẩm lỗi nghiêm trọng so với mô tả và không khắc phục được trong 7 ngày, hoặc bạn đã thanh toán nhưng không nhận được file.",
+      "Ngoài phạm vi: tùy biến theo ý bạn, lỗi do tự sửa code, hỗ trợ hosting bên thứ ba."
+    ]
+  },
+  "notFound": { "title": "Không tìm thấy trang", "home": "Về trang chủ" },
+  "footer": "Bản quyền thuộc về chủ website."
+}

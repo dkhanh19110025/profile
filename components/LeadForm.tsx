@@ -1,0 +1,65 @@
+"use client";
+
+import { useState } from "react";
+
+type T = {
+  name: string; email: string; type: string; types: string[]; budget: string;
+  message: string; send: string; ok: string; err: string;
+};
+
+export default function LeadForm({ t, kind }: { t: T; kind: "quote" | "contact" }) {
+  const [msg, setMsg] = useState<{ text: string; ok: boolean } | null>(null);
+  const [busy, setBusy] = useState(false);
+
+  async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    const form = e.currentTarget;
+    setBusy(true);
+    try {
+      const body = { ...Object.fromEntries(new FormData(form)), kind };
+      const res = await fetch("/api/lead", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify(body),
+      });
+      if (!res.ok) throw new Error();
+      form.reset();
+      setMsg({ text: t.ok, ok: true });
+    } catch {
+      setMsg({ text: t.err, ok: false });
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  const field = (label: string, el: React.ReactNode) => (
+    <label className="block text-sm text-muted">
+      {label}
+      <div className="mt-1 text-text">{el}</div>
+    </label>
+  );
+
+  return (
+    <form onSubmit={onSubmit} className="card grid gap-4 p-6">
+      {field(t.name, <input name="name" required maxLength={100} autoComplete="name" className="input" />)}
+      {field(t.email, <input name="email" type="email" required maxLength={200} autoComplete="email" className="input" />)}
+      {kind === "quote" && (
+        <>
+          {field(t.type, (
+            <select name="projectType" className="input">
+              {t.types.map((x) => <option key={x}>{x}</option>)}
+            </select>
+          ))}
+          {field(t.budget, <input name="budget" maxLength={100} className="input" />)}
+        </>
+      )}
+      {field(t.message, <textarea name="message" required rows={5} maxLength={3000} className="input" />)}
+      {/* honeypot chống bot đơn giản */}
+      <input name="website" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+      <button className="btn" disabled={busy}>{t.send}</button>
+      <p role="alert" aria-live="polite" className={`min-h-5 text-sm ${msg?.ok ? "text-success" : "text-danger"}`}>
+        {msg?.text}
+      </p>
+    </form>
+  );
+}

@@ -1,0 +1,70 @@
+{
+  "brand": "Khanh Dev",
+  "nav": { "products": "Products", "services": "Services", "projects": "Projects", "about": "About", "contact": "Contact", "quote": "Get a quote" },
+  "home": {
+    "title": "I build websites for you, or you buy a ready-made one.",
+    "sub": "Custom web development plus templates and source code you can use right away. Live demos included.",
+    "ctaQuote": "Get a quote",
+    "ctaProducts": "Browse products",
+    "featured": "Featured products",
+    "process": "How we work",
+    "steps": ["Consult", "Quote", "Deposit", "Build", "Handover and warranty"]
+  },
+  "about": {
+    "title": "About",
+    "body": "I'm a web developer. I build clean, fast, easy-to-use interfaces. (Add your story, skills and photo here.)"
+  },
+  "services": {
+    "title": "Web development services",
+    "from": "From",
+    "custom": "Custom quote",
+    "items": [
+      { "name": "Landing page", "desc": "A single page for your product or service, fast and mobile-friendly.", "price": "X VND" },
+      { "name": "Business website", "desc": "Multiple pages, contact form, basic SEO.", "price": "Y VND" },
+      { "name": "E-commerce / custom features", "desc": "Cart, payments and admin tailored to your needs.", "price": null }
+    ]
+  },
+  "projects": { "title": "Projects", "empty": "Past projects will be added here." },
+  "products": {
+    "title": "Ready-made products",
+    "demo": "View demo",
+    "buy": "Buy via Zalo",
+    "license": "License",
+    "standard": "Standard (1 website)",
+    "extended": "Extended (multiple websites)",
+    "back": "All products"
+  },
+  "contact": { "title": "Contact", "sub": "Message me on Zalo or send the form. I reply during working hours." },
+  "quote": { "title": "Request a quote", "sub": "Describe your project briefly and I'll reply with a quote." },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "type": "Website type",
+    "types": ["Landing page", "Business website", "E-commerce", "Other"],
+    "budget": "Estimated budget",
+    "message": "Message",
+    "send": "Send",
+    "ok": "Sent. I'll get back to you soon.",
+    "err": "Could not send. Please check the details and try again."
+  },
+  "license": {
+    "title": "License",
+    "items": [
+      "Standard: use on 1 website of your own.",
+      "Extended: use on multiple websites, or build sites for your clients.",
+      "You may modify and customize. You may not resell, redistribute or republish the original source.",
+      "Copyright stays with the author. A LICENSE file is included in the download."
+    ]
+  },
+  "refund": {
+    "title": "Refunds and support",
+    "items": [
+      "Product bug support for 30 days after purchase.",
+      "Downloaded digital products are not refundable.",
+      "Refund if the product has a serious defect versus its description that cannot be fixed within 7 days, or you paid but did not receive the files.",
+      "Out of scope: custom changes, errors from your own edits, third-party hosting support."
+    ]
+  },
+  "notFound": { "title": "Page not found", "home": "Back to home" },
+  "footer": "All rights reserved."
+}
