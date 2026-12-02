@@ -1,115 +1,224 @@
 @import "tailwindcss";
 
-/* Tokens theo thietke.md */
+/* Design tokens: Minimal Soft UI, 1 màu nhấn xanh dương -> cyan. Đổi theme bằng data-theme trên <html> */
 :root {
-  --bg: #f6f7fb;
+  --bg: #f8faff;
   --card: #ffffff;
-  --text: #0f172a;
-  --muted: #64748b;
-  --border: #e2e8f0;
-  --accent: #3b82f6;
-  --accent-2: #06b6d4;
+  --card-2: #f0f4fc;
+  --text: #0b1220;
+  --muted: #506078;
+  --border: #e1e7f2;
+  --accent: #2563eb;
   --accent-ink: #ffffff;
-  --danger: #ef4444;
-  --success: #16a34a;
-  --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  --grad-end: #0e7490; /* đầu cuối gradient, đủ tương phản với chữ trắng */
+  --danger: #dc2626;
+  --success: #15803d;
+  --shadow: 0 2px 4px rgba(15, 23, 42, 0.03), 0 20px 48px rgba(15, 23, 42, 0.07);
+  --glow-1: rgba(37, 99, 235, 0.16);
+  --glow-2: rgba(6, 182, 212, 0.13);
 }
 
 :root[data-theme="dark"] {
-  --bg: #0b0f1a;
-  --card: #121826;
-  --text: #e5e7eb;
-  --muted: #94a3b8;
-  --border: #243044;
-  --accent: #60a5fa;
-  --accent-2: #22d3ee;
-  --accent-ink: #06121f;
+  --bg: #070a12;
+  --card: #0e1422;
+  --card-2: #131b2e;
+  --text: #e8ecf5;
+  --muted: #93a0b8;
+  --border: #1f2a42;
+  --accent: #6ea8ff;
+  --accent-ink: #04101f;
+  --grad-end: #22d3ee;
   --danger: #f87171;
   --success: #4ade80;
-  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 20px 48px rgba(0, 0, 0, 0.4);
+  --glow-1: rgba(96, 140, 255, 0.18);
+  --glow-2: rgba(34, 211, 238, 0.1);
 }
 
 @theme inline {
   --color-bg: var(--bg);
   --color-card: var(--card);
+  --color-card2: var(--card-2);
   --color-text: var(--text);
   --color-muted: var(--muted);
   --color-line: var(--border);
   --color-accent: var(--accent);
-  --color-accent-2: var(--accent-2);
   --color-ink: var(--accent-ink);
   --color-danger: var(--danger);
   --color-success: var(--success);
-  --shadow-soft: var(--shadow);
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
   transition: background-color 0.25s, color 0.25s;
 }
 
+/* Hai vệt sáng mờ cố định phía sau nội dung */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(900px 520px at 12% -8%, var(--glow-1), transparent 60%),
+    radial-gradient(760px 480px at 100% 18%, var(--glow-2), transparent 60%);
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+/* ---------- Thành phần dùng lại ---------- */
+/* Đặt trong @layer components để class tiện ích Tailwind (hidden, sm:inline-flex...) ghi đè được */
+@layer components {
 .card {
   background: var(--card);
   border: 1px solid var(--border);
-  border-radius: 16px;
+  border-radius: 24px;
   box-shadow: var(--shadow);
 }
+.card-hover {
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.25s, box-shadow 0.25s;
+}
+.card-hover:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
 
-.btn {
-  display: inline-block;
-  padding: 12px 20px;
-  border-radius: 12px;
+.btn,
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: 999px;
   font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.2s, border-color 0.2s;
+}
+.btn {
   color: var(--accent-ink);
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
-  transition: transform 0.15s, box-shadow 0.15s;
+  background: linear-gradient(135deg, var(--accent), var(--grad-end));
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 28%, transparent);
 }
 .btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px color-mix(in srgb, var(--accent) 35%, transparent);
+  box-shadow: 0 10px 26px color-mix(in srgb, var(--accent) 38%, transparent);
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: progress;
+  transform: none;
 }
 .btn-ghost {
-  display: inline-block;
-  padding: 12px 20px;
-  border-radius: 12px;
-  font-weight: 600;
   border: 1px solid var(--border);
+  background: var(--card);
+}
+.btn-ghost:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--card) 80%, transparent);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.pill::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--success);
+}
+
+.eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.grad-text {
+  background: linear-gradient(120deg, var(--accent), var(--grad-end));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.icon-box {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
 .input {
   width: 100%;
-  padding: 12px 14px;
-  background: transparent;
+  padding: 13px 14px;
+  background: var(--card);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 16px;
   font: inherit;
   font-size: 16px;
+  transition: border-color 0.2s, box-shadow 0.2s;
 }
 .input:focus {
   outline: none;
   border-color: var(--accent);
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent);
 }
+}
 
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
+  border-radius: 6px;
 }
 
+summary {
+  cursor: pointer;
+}
+
+/* ---------- Chuyển động (chỉ transform/opacity) ---------- */
 .rise {
-  animation: rise 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation: rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  animation-delay: var(--d, 0ms);
 }
 @keyframes rise {
   from {
     opacity: 0;
-    transform: translateY(12px);
+    transform: translateY(14px);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
   * {
     animation: none !important;
     transition: none !important;

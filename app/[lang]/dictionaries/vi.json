@@ -1,14 +1,48 @@
 {
   "brand": "Khanh Dev",
-  "nav": { "products": "Sản phẩm", "services": "Dịch vụ", "projects": "Dự án", "about": "Giới thiệu", "contact": "Liên hệ", "quote": "Báo giá" },
+  "nav": {
+    "products": "Sản phẩm",
+    "services": "Dịch vụ",
+    "projects": "Dự án",
+    "about": "Giới thiệu",
+    "contact": "Liên hệ",
+    "quote": "Báo giá"
+  },
   "home": {
-    "title": "Mình làm website cho bạn, hoặc bạn mua mẫu có sẵn.",
     "sub": "Dịch vụ làm web theo yêu cầu và template, source code dùng được ngay. Có demo trực tiếp.",
     "ctaQuote": "Nhận báo giá",
     "ctaProducts": "Xem sản phẩm",
     "featured": "Sản phẩm nổi bật",
     "process": "Quy trình làm việc",
-    "steps": ["Tư vấn", "Báo giá", "Đặt cọc", "Thực hiện", "Bàn giao và bảo hành"]
+    "steps": [
+      "Tư vấn",
+      "Báo giá",
+      "Đặt cọc",
+      "Thực hiện",
+      "Bàn giao và bảo hành"
+    ],
+    "titleA": "Mình làm website cho bạn,",
+    "titleB": "hoặc bạn mua mẫu có sẵn.",
+    "eyebrow": "Làm web · Template · Source code",
+    "perks": [
+      {
+        "t": "Demo trực tiếp",
+        "d": "Xem và dùng thử trước khi mua."
+      },
+      {
+        "t": "Giao file hoặc cài giúp",
+        "d": "Tự tải về, hoặc mình deploy lên hosting của bạn."
+      },
+      {
+        "t": "Hỗ trợ 30 ngày",
+        "d": "Sản phẩm có lỗi thì mình sửa."
+      }
+    ],
+    "ctaTitle": "Sẵn sàng bắt đầu dự án của bạn?",
+    "ctaSub": "Mô tả ngắn gọn, mình sẽ báo giá và hẹn trao đổi.",
+    "viewAll": "Xem tất cả sản phẩm",
+    "details": "Xem chi tiết",
+    "perksTitle": "Vì sao chọn mình"
   },
   "about": {
     "title": "Giới thiệu",
@@ -19,12 +53,27 @@
     "from": "Từ",
     "custom": "Báo giá theo yêu cầu",
     "items": [
-      { "name": "Landing page", "desc": "Một trang giới thiệu sản phẩm hoặc dịch vụ, tải nhanh, đẹp trên điện thoại.", "price": "X đồng" },
-      { "name": "Web giới thiệu doanh nghiệp", "desc": "Nhiều trang, có form liên hệ, chuẩn SEO cơ bản.", "price": "Y đồng" },
-      { "name": "Web bán hàng, tính năng riêng", "desc": "Giỏ hàng, thanh toán, quản trị theo nhu cầu.", "price": null }
+      {
+        "name": "Landing page",
+        "desc": "Một trang giới thiệu sản phẩm hoặc dịch vụ, tải nhanh, đẹp trên điện thoại.",
+        "price": "X đồng"
+      },
+      {
+        "name": "Web giới thiệu doanh nghiệp",
+        "desc": "Nhiều trang, có form liên hệ, chuẩn SEO cơ bản.",
+        "price": "Y đồng"
+      },
+      {
+        "name": "Web bán hàng, tính năng riêng",
+        "desc": "Giỏ hàng, thanh toán, quản trị theo nhu cầu.",
+        "price": null
+      }
     ]
   },
-  "projects": { "title": "Dự án", "empty": "Các dự án đã làm sẽ được thêm vào đây." },
+  "projects": {
+    "title": "Dự án",
+    "empty": "Các dự án đã làm sẽ được thêm vào đây."
+  },
   "products": {
     "title": "Sản phẩm có sẵn",
     "demo": "Xem demo",
@@ -34,13 +83,24 @@
     "extended": "Extended (nhiều website)",
     "back": "Tất cả sản phẩm"
   },
-  "contact": { "title": "Liên hệ", "sub": "Nhắn Zalo hoặc gửi biểu mẫu, mình phản hồi trong giờ làm việc." },
-  "quote": { "title": "Yêu cầu báo giá", "sub": "Mô tả ngắn gọn, mình sẽ báo giá và hẹn trao đổi." },
+  "contact": {
+    "title": "Liên hệ",
+    "sub": "Nhắn Zalo hoặc gửi biểu mẫu, mình phản hồi trong giờ làm việc."
+  },
+  "quote": {
+    "title": "Yêu cầu báo giá",
+    "sub": "Mô tả ngắn gọn, mình sẽ báo giá và hẹn trao đổi."
+  },
   "form": {
     "name": "Họ tên",
     "email": "Email",
     "type": "Loại website",
-    "types": ["Landing page", "Web giới thiệu", "Web bán hàng", "Khác"],
+    "types": [
+      "Landing page",
+      "Web giới thiệu",
+      "Web bán hàng",
+      "Khác"
+    ],
     "budget": "Ngân sách dự kiến",
     "message": "Nội dung",
     "send": "Gửi",
@@ -65,6 +125,67 @@
       "Ngoài phạm vi: tùy biến theo ý bạn, lỗi do tự sửa code, hỗ trợ hosting bên thứ ba."
     ]
   },
-  "notFound": { "title": "Không tìm thấy trang", "home": "Về trang chủ" },
-  "footer": "Bản quyền thuộc về chủ website."
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "home": "Về trang chủ"
+  },
+  "footer": "Bản quyền thuộc về chủ website.",
+  "meta": {
+    "description": "Dịch vụ làm website theo yêu cầu, template và source code có demo trực tiếp."
+  },
+  "footerLinks": {
+    "reviews": "Đánh giá",
+    "faq": "FAQ",
+    "license": "Giấy phép",
+    "refund": "Hoàn tiền và hỗ trợ",
+    "terms": "Điều khoản",
+    "privacy": "Bảo mật"
+  },
+  "reviews": {
+    "title": "Đánh giá của khách",
+    "empty": "Phản hồi thật từ khách hàng sẽ được thêm vào đây."
+  },
+  "faq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "q": "Tôi nhận sản phẩm như thế nào?",
+        "a": "Bạn tự tải file về, hoặc chọn để mình cài đặt giúp lên hosting của bạn (phụ thu cố định)."
+      },
+      {
+        "q": "Giấy phép Standard và Extended khác nhau gì?",
+        "a": "Standard dùng cho 1 website của bạn. Extended dùng cho nhiều website hoặc làm web cho khách của bạn."
+      },
+      {
+        "q": "Tôi thanh toán bằng cách nào?",
+        "a": "Chuyển khoản qua mã QR VietQR. Khách quốc tế liên hệ để được hướng dẫn."
+      },
+      {
+        "q": "Làm web theo yêu cầu báo giá thế nào?",
+        "a": "Bạn gửi biểu mẫu báo giá, mình tư vấn rồi chốt giá. Cọc 30–50% trước khi bắt đầu."
+      },
+      {
+        "q": "Có hoàn tiền không?",
+        "a": "Sản phẩm số đã tải về không hoàn tiền, trừ khi lỗi nghiêm trọng không khắc phục được. Xem trang Hoàn tiền và hỗ trợ."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Điều khoản sử dụng",
+    "items": [
+      "Bằng việc mua hàng hoặc đặt dịch vụ, bạn đồng ý với giấy phép và chính sách hoàn tiền trên website.",
+      "Nội dung và mã nguồn thuộc bản quyền của tác giả, trừ phần được cấp phép theo gói bạn mua.",
+      "Dịch vụ theo yêu cầu: phạm vi, giá và tiến độ được thống nhất bằng văn bản trước khi bắt đầu.",
+      "Các điều khoản có thể được cập nhật; phiên bản hiện hành là phiên bản đăng trên trang này."
+    ]
+  },
+  "privacy": {
+    "title": "Chính sách bảo mật",
+    "items": [
+      "Mình thu thập: họ tên, email, nội dung bạn gửi qua biểu mẫu, và thông tin đơn hàng khi bạn mua.",
+      "Dữ liệu chỉ dùng để phản hồi yêu cầu, xử lý đơn và hỗ trợ bạn.",
+      "Mình không bán dữ liệu của bạn và không lưu thông tin thẻ.",
+      "Muốn xem hoặc xóa dữ liệu của mình, hãy liên hệ qua email hoặc Zalo ở trang Liên hệ."
+    ]
+  }
 }

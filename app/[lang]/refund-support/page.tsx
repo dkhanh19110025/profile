@@ -1,13 +1,13 @@
+import TextPage from "@/components/TextPage";
+import { pageMeta } from "@/lib/seo";
 import { load } from "../dictionaries";
+
+export async function generateMetadata({ params }: PageProps<"/[lang]/refund-support">) {
+  const { lang, t } = await load(params);
+  return pageMeta(lang, "/refund-support", t.refund.title);
+}
 
 export default async function Refund({ params }: PageProps<"/[lang]/refund-support">) {
   const { t } = await load(params);
-  return (
-    <div className="rise max-w-2xl">
-      <h1 className="mb-4 text-3xl font-bold">{t.refund.title}</h1>
-      <ul className="list-disc space-y-2 pl-5 text-muted">
-        {t.refund.items.map((x) => <li key={x}>{x}</li>)}
-      </ul>
-    </div>
-  );
+  return <TextPage title={t.refund.title} items={t.refund.items} />;
 }

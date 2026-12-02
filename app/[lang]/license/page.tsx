@@ -1,13 +1,13 @@
+import TextPage from "@/components/TextPage";
+import { pageMeta } from "@/lib/seo";
 import { load } from "../dictionaries";
+
+export async function generateMetadata({ params }: PageProps<"/[lang]/license">) {
+  const { lang, t } = await load(params);
+  return pageMeta(lang, "/license", t.license.title);
+}
 
 export default async function License({ params }: PageProps<"/[lang]/license">) {
   const { t } = await load(params);
-  return (
-    <div className="rise max-w-2xl">
-      <h1 className="mb-4 text-3xl font-bold">{t.license.title}</h1>
-      <ul className="list-disc space-y-2 pl-5 text-muted">
-        {t.license.items.map((x) => <li key={x}>{x}</li>)}
-      </ul>
-    </div>
-  );
+  return <TextPage title={t.license.title} items={t.license.items} />;
 }

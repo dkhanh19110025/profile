@@ -1,14 +1,48 @@
 {
   "brand": "Khanh Dev",
-  "nav": { "products": "Products", "services": "Services", "projects": "Projects", "about": "About", "contact": "Contact", "quote": "Get a quote" },
+  "nav": {
+    "products": "Products",
+    "services": "Services",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "quote": "Get a quote"
+  },
   "home": {
-    "title": "I build websites for you, or you buy a ready-made one.",
     "sub": "Custom web development plus templates and source code you can use right away. Live demos included.",
     "ctaQuote": "Get a quote",
     "ctaProducts": "Browse products",
     "featured": "Featured products",
     "process": "How we work",
-    "steps": ["Consult", "Quote", "Deposit", "Build", "Handover and warranty"]
+    "steps": [
+      "Consult",
+      "Quote",
+      "Deposit",
+      "Build",
+      "Handover and warranty"
+    ],
+    "titleA": "I build websites for you,",
+    "titleB": "or you buy a ready-made one.",
+    "eyebrow": "Web development · Templates · Source code",
+    "perks": [
+      {
+        "t": "Live demos",
+        "d": "Try it before you buy."
+      },
+      {
+        "t": "Download or we install",
+        "d": "Download the files, or I deploy to your hosting."
+      },
+      {
+        "t": "30 days support",
+        "d": "If the product has a bug, I fix it."
+      }
+    ],
+    "ctaTitle": "Ready to start your project?",
+    "ctaSub": "Describe it briefly and I will reply with a quote.",
+    "viewAll": "View all products",
+    "details": "View details",
+    "perksTitle": "Why work with me"
   },
   "about": {
     "title": "About",
@@ -19,12 +53,27 @@
     "from": "From",
     "custom": "Custom quote",
     "items": [
-      { "name": "Landing page", "desc": "A single page for your product or service, fast and mobile-friendly.", "price": "X VND" },
-      { "name": "Business website", "desc": "Multiple pages, contact form, basic SEO.", "price": "Y VND" },
-      { "name": "E-commerce / custom features", "desc": "Cart, payments and admin tailored to your needs.", "price": null }
+      {
+        "name": "Landing page",
+        "desc": "A single page for your product or service, fast and mobile-friendly.",
+        "price": "X VND"
+      },
+      {
+        "name": "Business website",
+        "desc": "Multiple pages, contact form, basic SEO.",
+        "price": "Y VND"
+      },
+      {
+        "name": "E-commerce / custom features",
+        "desc": "Cart, payments and admin tailored to your needs.",
+        "price": null
+      }
     ]
   },
-  "projects": { "title": "Projects", "empty": "Past projects will be added here." },
+  "projects": {
+    "title": "Projects",
+    "empty": "Past projects will be added here."
+  },
   "products": {
     "title": "Ready-made products",
     "demo": "View demo",
@@ -34,13 +83,24 @@
     "extended": "Extended (multiple websites)",
     "back": "All products"
   },
-  "contact": { "title": "Contact", "sub": "Message me on Zalo or send the form. I reply during working hours." },
-  "quote": { "title": "Request a quote", "sub": "Describe your project briefly and I'll reply with a quote." },
+  "contact": {
+    "title": "Contact",
+    "sub": "Message me on Zalo or send the form. I reply during working hours."
+  },
+  "quote": {
+    "title": "Request a quote",
+    "sub": "Describe your project briefly and I'll reply with a quote."
+  },
   "form": {
     "name": "Name",
     "email": "Email",
     "type": "Website type",
-    "types": ["Landing page", "Business website", "E-commerce", "Other"],
+    "types": [
+      "Landing page",
+      "Business website",
+      "E-commerce",
+      "Other"
+    ],
     "budget": "Estimated budget",
     "message": "Message",
     "send": "Send",
@@ -65,6 +125,67 @@
       "Out of scope: custom changes, errors from your own edits, third-party hosting support."
     ]
   },
-  "notFound": { "title": "Page not found", "home": "Back to home" },
-  "footer": "All rights reserved."
+  "notFound": {
+    "title": "Page not found",
+    "home": "Back to home"
+  },
+  "footer": "All rights reserved.",
+  "meta": {
+    "description": "Custom website development, templates and source code with live demos."
+  },
+  "footerLinks": {
+    "reviews": "Reviews",
+    "faq": "FAQ",
+    "license": "License",
+    "refund": "Refunds and support",
+    "terms": "Terms",
+    "privacy": "Privacy"
+  },
+  "reviews": {
+    "title": "Customer reviews",
+    "empty": "Real customer feedback will be added here."
+  },
+  "faq": {
+    "title": "FAQ",
+    "items": [
+      {
+        "q": "How do I receive a product?",
+        "a": "Download the files yourself, or choose to have me install it on your hosting (fixed extra fee)."
+      },
+      {
+        "q": "Standard vs Extended license?",
+        "a": "Standard covers 1 website of your own. Extended covers multiple websites or building sites for your clients."
+      },
+      {
+        "q": "How do I pay?",
+        "a": "Bank transfer via VietQR code. International customers please contact me for instructions."
+      },
+      {
+        "q": "How does a custom project quote work?",
+        "a": "Send the quote form, we discuss, then agree a price. A 30–50% deposit is due before work starts."
+      },
+      {
+        "q": "Are refunds available?",
+        "a": "Downloaded digital products are not refundable unless there is a serious defect that cannot be fixed. See Refunds and support."
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of use",
+    "items": [
+      "By buying a product or ordering a service you accept the license and refund policy on this website.",
+      "Content and source code are the author's copyright, except what is licensed under your purchased plan.",
+      "Custom work: scope, price and timeline are agreed in writing before work starts.",
+      "Terms may be updated; the version published on this page is the current one."
+    ]
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "items": [
+      "I collect: your name, email, the message you submit through forms, and order details when you buy.",
+      "Data is used only to reply to you, process orders and provide support.",
+      "I do not sell your data and I do not store card details.",
+      "To view or delete your data, contact me by email or Zalo on the Contact page."
+    ]
+  }
 }
