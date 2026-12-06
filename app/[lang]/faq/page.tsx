@@ -12,14 +12,14 @@ export default async function Faq({ params }: PageProps<"/[lang]/faq">) {
   return (
     <>
       <PageHeader title={t.faq.title} />
-      <div className="grid max-w-2xl gap-3">
+      <div className="max-w-2xl divide-y divide-line surface px-6">
         {t.faq.items.map((x) => (
-          <details key={x.q} className="card group p-5">
-            <summary className="flex list-none items-center justify-between gap-4 font-semibold [&::-webkit-details-marker]:hidden">
+          <details key={x.q} className="group py-5">
+            <summary className="flex list-none items-center justify-between gap-4 font-display text-xl font-bold [&::-webkit-details-marker]:hidden">
               {x.q}
-              <span aria-hidden="true" className="text-xl text-accent transition-transform group-open:rotate-45">+</span>
+              <span aria-hidden="true" className="text-3xl leading-none text-accent transition-transform group-open:rotate-45">+</span>
             </summary>
-            <p className="mt-3 text-muted">{x.a}</p>
+            <p className="mt-3 max-w-xl text-lg text-muted">{x.a}</p>
           </details>
         ))}
       </div>

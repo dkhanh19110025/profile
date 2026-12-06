@@ -33,14 +33,14 @@ export default function LeadForm({ t, kind }: { t: T; kind: "quote" | "contact" 
   }
 
   const field = (label: string, el: React.ReactNode) => (
-    <label className="block text-sm font-medium">
+    <label className="block text-[15px] font-semibold">
       {label}
-      <div className="mt-1.5 font-normal">{el}</div>
+      <div className="mt-2 font-normal">{el}</div>
     </label>
   );
 
   return (
-    <form onSubmit={onSubmit} className="card grid gap-5 p-6 sm:p-8">
+    <form onSubmit={onSubmit} className="grid gap-5 surface p-6 sm:p-8">
       {field(t.name, <input name="name" required maxLength={100} autoComplete="name" className="input" />)}
       {field(t.email, <input name="email" type="email" required maxLength={200} autoComplete="email" className="input" />)}
       {kind === "quote" && (

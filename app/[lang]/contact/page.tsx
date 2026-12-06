@@ -1,3 +1,4 @@
+import Icon from "@/components/Icon";
 import LeadForm from "@/components/LeadForm";
 import PageHeader from "@/components/PageHeader";
 import { pageMeta } from "@/lib/seo";
@@ -18,13 +19,16 @@ export default async function Contact({ params }: PageProps<"/[lang]/contact">) 
     ["GitHub", site.github],
   ];
   return (
-    <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr]">
+    <div className="grid gap-12 lg:grid-cols-[1fr_1.1fr]">
       <div>
-        <PageHeader eyebrow={t.nav.contact} title={t.contact.title} sub={t.contact.sub} />
-        <ul className="flex flex-wrap gap-3">
+        <PageHeader title={t.contact.title} sub={t.contact.sub} />
+        <ul className="divide-y divide-line surface px-6">
           {links.map(([n, h]) => (
             <li key={n}>
-              <a href={h} target="_blank" rel="noopener noreferrer" className="btn-ghost">{n}</a>
+              <a href={h} target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between py-4 font-display text-2xl font-bold hover:text-accent">
+                {n}
+                <Icon name="arrow" className="size-5 transition-transform group-hover:translate-x-1" />
+              </a>
             </li>
           ))}
         </ul>

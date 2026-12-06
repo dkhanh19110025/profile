@@ -12,11 +12,9 @@ export default async function About({ params }: PageProps<"/[lang]/about">) {
   const { t } = await load(params);
   return (
     <>
-      <PageHeader eyebrow={t.nav.about} title={t.about.title} />
-      <div className="card max-w-2xl p-8">
-        <p className="text-lg text-muted">{t.about.body}</p>
-        <a className="btn-ghost mt-6" href={site.github} target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
+      <PageHeader title={t.about.title} />
+      <p className="max-w-3xl font-display text-[clamp(1.6rem,3.2vw,2.4rem)] font-semibold leading-snug tracking-tight">{t.about.body}</p>
+      <a className="btn-ghost mt-10" href={site.github} target="_blank" rel="noopener noreferrer">GitHub</a>
     </>
   );
 }

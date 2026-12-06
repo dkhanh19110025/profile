@@ -11,8 +11,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/quote">) {
 export default async function Quote({ params }: PageProps<"/[lang]/quote">) {
   const { t } = await load(params);
   return (
-    <div className="max-w-xl">
-      <PageHeader eyebrow={t.nav.quote} title={t.quote.title} sub={t.quote.sub} />
+    <div className="max-w-2xl">
+      <PageHeader title={t.quote.title} sub={t.quote.sub} />
       <LeadForm t={t.form} kind="quote" />
     </div>
   );

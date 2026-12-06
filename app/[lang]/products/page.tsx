@@ -13,12 +13,10 @@ export default async function Products({ params }: PageProps<"/[lang]/products">
   const { lang, t } = await load(params);
   return (
     <>
-      <PageHeader eyebrow={t.nav.products} title={t.products.title} sub={t.home.sub} />
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <PageHeader title={t.products.title} sub={t.home.sub} />
+      <div className="grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
         {products.map((p, i) => (
-          <div key={p.slug} className="rise" style={{ "--d": `${i * 60}ms` } as React.CSSProperties}>
-            <ProductCard lang={lang} p={p} index={i} details={t.home.details} />
-          </div>
+          <ProductCard key={p.slug} lang={lang} p={p} index={i} details={t.home.details} />
         ))}
       </div>
     </>

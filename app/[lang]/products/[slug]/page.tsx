@@ -23,32 +23,30 @@ export default async function Product({ params }: PageProps<"/[lang]/products/[s
   const p = products[i];
 
   return (
-    <div className="rise">
-      <Link href={`/${lang}/products`} className="text-sm text-muted hover:text-accent">← {t.products.back}</Link>
-      <div className="mt-6 grid gap-10 lg:grid-cols-[1.2fr_0.8fr]">
-        <div className="card p-5">
-          <BrowserFrame hue={(i * 47 + 215) % 360} className="[&>div:last-child]:p-6 [&>div:last-child>div:first-child]:h-48" />
-        </div>
+    <div>
+      <Link href={`/${lang}/products`} className="font-medium text-muted underline-offset-4 hover:text-accent hover:underline">← {t.products.back}</Link>
+      <div className="mt-8 grid gap-12 lg:grid-cols-[1.2fr_0.8fr]">
+        <BrowserFrame variant={i} className="h-fit" />
 
-        <div className="grid content-start gap-5">
+        <div className="grid content-start gap-7">
           <div>
-            <h1 className="text-4xl font-bold">{p.name[lang]}</h1>
-            <p className="mt-3 text-muted">{p.desc[lang]}</p>
-            <p className="mt-3 flex flex-wrap gap-2">
-              {p.tech.map((x) => <span key={x} className="pill !py-1 before:hidden">{x}</span>)}
+            <h1 className="text-[clamp(2.4rem,5vw,3.8rem)]">{p.name[lang]}</h1>
+            <p className="mt-4 text-lg text-muted">{p.desc[lang]}</p>
+            <p className="mt-4 flex flex-wrap gap-2">
+              {p.tech.map((x) => <span key={x} className="rounded-full border border-line bg-card px-3 py-1 text-sm font-medium">{x}</span>)}
             </p>
           </div>
 
-          <div className="card grid gap-3 p-5">
+          <div className="grid gap-4 border-y border-line py-5">
             {([["standard", p.standard], ["extended", p.extended]] as const).map(([k, v]) => (
-              <div key={k} className="flex items-center justify-between gap-3">
-                <span className="flex items-center gap-2 text-muted">
+              <div key={k} className="flex items-baseline justify-between gap-3">
+                <span className="flex items-center gap-2">
                   <Icon name="check" className="size-4 text-success" /> {t.products[k]}
                 </span>
-                <b className="text-lg">{vnd(v)}</b>
+                <b className="font-display text-2xl">{vnd(v)}</b>
               </div>
             ))}
-            <Link href={`/${lang}/license`} className="text-sm text-accent underline">{t.products.license}</Link>
+            <Link href={`/${lang}/license`} className="text-sm font-medium text-accent underline underline-offset-4">{t.products.license}</Link>
           </div>
 
           <div className="flex flex-wrap gap-3">
