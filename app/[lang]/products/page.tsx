@@ -13,7 +13,7 @@ export default async function Products({ params }: PageProps<"/[lang]/products">
   const { lang, t } = await load(params);
   return (
     <>
-      <PageHeader title={t.products.title} sub={t.home.sub} />
+      <PageHeader title={t.products.title} sub={t.products.sub} />
       <div className="grid gap-x-8 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
         {products.map((p, i) => (
           <ProductCard key={p.slug} lang={lang} p={p} index={i} details={t.home.details} />

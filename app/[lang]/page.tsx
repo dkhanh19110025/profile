@@ -3,10 +3,10 @@ import GlowCard from "@/components/GlowCard";
 import HeroDeck from "@/components/HeroDeck";
 import Icon, { type IconName } from "@/components/Icon";
 import ProductCard from "@/components/ProductCard";
-import Process from "@/components/Process";
+import ProjectCard from "@/components/ProjectCard";
 import Reveal from "@/components/Reveal";
 import { pageMeta } from "@/lib/seo";
-import { products } from "@/lib/site";
+import { products, projects, servicePrice, vnd } from "@/lib/site";
 import { load } from "./dictionaries";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]">) {
@@ -29,6 +29,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
   const { lang, t } = await load(params);
   const h = t.home;
   const [first, ...rest] = products.slice(0, 3);
+  const typeLabels = Object.fromEntries(t.services.items.map((i) => [i.id, i.name]));
+  const quotes = projects.filter((p) => p.quote);
   const ticker = [...h.eyebrow.split(" · "), ...products[0].tech];
 
   return (
@@ -93,6 +95,68 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
         </ul>
       </section>
 
+      {/* Dịch vụ */}
+      <section>
+        <Reveal className="mb-10 flex flex-wrap items-end justify-between gap-4">
+          <h2 className="text-[clamp(2rem,4.5vw,3.25rem)]">{h.servicesTitle}</h2>
+          <Link href={`/${lang}/services`} className="flex items-center gap-1.5 font-semibold text-accent">
+            {h.viewServices} <Icon name="arrow" className="size-4" />
+          </Link>
+        </Reveal>
+        <ul className="grid gap-5 md:grid-cols-3">
+          {t.services.items.map((s, i) => {
+            const price = servicePrice[s.id as keyof typeof servicePrice];
+            return (
+              <li key={s.id}>
+                <Reveal delay={i * 100} className="h-full">
+                  <GlowCard className="surface h-full">
+                    <Link href={`/${lang}/services#${s.id}`} className="flex h-full flex-col p-7">
+                      <h3 className="text-2xl">{s.name}</h3>
+                      <p className="mt-2 text-muted">{s.desc}</p>
+                      <p className="mt-auto pt-6 font-display text-xl font-bold">
+                        {price ? <><span className="text-base font-medium text-muted">{t.services.from} </span>{vnd(price)}</> : t.services.custom}
+                      </p>
+                    </Link>
+                  </GlowCard>
+                </Reveal>
+              </li>
+            );
+          })}
+        </ul>
+      </section>
+
+      {/* Dự án gần đây */}
+      <section>
+        <Reveal className="mb-10 flex flex-wrap items-end justify-between gap-4">
+          <h2 className="text-[clamp(2rem,4.5vw,3.25rem)]">{h.projectsTitle}</h2>
+          <Link href={`/${lang}/projects`} className="flex items-center gap-1.5 font-semibold text-accent">
+            {h.viewProjects} <Icon name="arrow" className="size-4" />
+          </Link>
+        </Reveal>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {projects.slice(0, 3).map((p, i) => (
+            <Reveal key={p.slug} delay={i * 100} className="h-full">
+              <ProjectCard lang={lang} p={p} typeLabel={typeLabels[p.type]} sampleLabel={t.projects.sample} details={h.details} />
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
+      {/* Nhận xét: chỉ hiện khi có nhận xét thật */}
+      {quotes.length > 0 && (
+        <section>
+          <h2 className="mb-10 text-[clamp(2rem,4.5vw,3.25rem)]">{t.projects.clientSays}</h2>
+          <div className="grid gap-5 md:grid-cols-2">
+            {quotes.map((p) => (
+              <figure key={p.slug} className="surface p-7">
+                <blockquote className="font-display text-xl font-semibold leading-snug">“{p.quote![lang]}”</blockquote>
+                <figcaption className="mt-4 text-muted">{p.quote!.author}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Sản phẩm nổi bật */}
       <section>
         <Reveal className="mb-10 flex flex-wrap items-end justify-between gap-4">
@@ -114,8 +178,6 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
           </div>
         </div>
       </section>
-
-      <Process title={h.process} steps={h.steps} />
 
       {/* CTA cuối trang */}
       <Reveal>

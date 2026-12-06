@@ -42,11 +42,36 @@
     "ctaSub": "Mô tả ngắn gọn, mình sẽ báo giá và hẹn trao đổi.",
     "viewAll": "Xem tất cả sản phẩm",
     "details": "Xem chi tiết",
-    "perksTitle": "Vì sao chọn mình"
+    "perksTitle": "Vì sao chọn mình",
+    "servicesTitle": "Mình làm gì",
+    "projectsTitle": "Dự án gần đây",
+    "viewServices": "Xem tất cả dịch vụ",
+    "viewProjects": "Xem tất cả dự án"
   },
   "about": {
     "title": "Giới thiệu",
-    "body": "Mình là lập trình viên web. Mình làm giao diện gọn, nhanh và dễ dùng. (Cập nhật câu chuyện, kỹ năng và ảnh của bạn tại đây.)"
+    "body": "Mình là lập trình viên web. Mình làm giao diện gọn, nhanh và dễ dùng. (Cập nhật câu chuyện, kỹ năng và ảnh của bạn tại đây.)",
+    "stats": {
+      "products": "Sản phẩm",
+      "projects": "Dự án",
+      "support": "Ngày hỗ trợ"
+    },
+    "stackTitle": "Công nghệ mình dùng",
+    "timelineTitle": "Hành trình",
+    "timeline": [
+      {
+        "year": "20XX",
+        "text": "Cập nhật mốc của bạn tại đây."
+      },
+      {
+        "year": "20XX",
+        "text": "Cập nhật mốc của bạn tại đây."
+      },
+      {
+        "year": "20XX",
+        "text": "Cập nhật mốc của bạn tại đây."
+      }
+    ]
   },
   "services": {
     "title": "Dịch vụ làm web",
@@ -54,25 +79,123 @@
     "custom": "Báo giá theo yêu cầu",
     "items": [
       {
+        "id": "landing",
         "name": "Landing page",
         "desc": "Một trang giới thiệu sản phẩm hoặc dịch vụ, tải nhanh, đẹp trên điện thoại.",
-        "price": "X đồng"
+        "fits": "Cá nhân, quảng cáo một sản phẩm hoặc sự kiện.",
+        "time": "5–7 ngày",
+        "includes": [
+          "1 trang, thiết kế riêng",
+          "Tối ưu cho điện thoại",
+          "Form liên hệ",
+          "Tối ưu tốc độ tải"
+        ]
       },
       {
+        "id": "business",
         "name": "Web giới thiệu doanh nghiệp",
         "desc": "Nhiều trang, có form liên hệ, chuẩn SEO cơ bản.",
-        "price": "Y đồng"
+        "fits": "Doanh nghiệp nhỏ, studio, phòng khám, trung tâm.",
+        "time": "2–3 tuần",
+        "includes": [
+          "Đến 8 trang",
+          "Chuẩn SEO cơ bản",
+          "Form liên hệ",
+          "Quản lý nội dung cơ bản"
+        ]
       },
       {
+        "id": "shop",
         "name": "Web bán hàng, tính năng riêng",
         "desc": "Giỏ hàng, thanh toán, quản trị theo nhu cầu.",
-        "price": null
+        "fits": "Cửa hàng online, hoặc cần tính năng không có sẵn.",
+        "time": "3–6 tuần",
+        "includes": [
+          "Giỏ hàng và thanh toán",
+          "Quản lý sản phẩm, đơn hàng",
+          "Tính năng riêng theo yêu cầu",
+          "Hỗ trợ triển khai"
+        ]
+      }
+    ],
+    "sub": "Chọn gói gần nhất với nhu cầu, phần còn lại mình tùy chỉnh. Giá chốt sau khi tư vấn.",
+    "popular": "Phổ biến",
+    "fitsLabel": "Phù hợp với",
+    "timeLabel": "Thời gian",
+    "includesLabel": "Bao gồm",
+    "pick": "Báo giá gói này",
+    "seeProjects": "Xem dự án cùng loại",
+    "compareTitle": "So sánh nhanh",
+    "compareRows": [
+      {
+        "label": "Số trang",
+        "v": [
+          "1",
+          "Đến 8",
+          "Theo yêu cầu"
+        ]
+      },
+      {
+        "label": "Chuẩn SEO",
+        "v": [
+          "Cơ bản",
+          "Cơ bản",
+          "Theo yêu cầu"
+        ]
+      },
+      {
+        "label": "Quản lý nội dung",
+        "v": [
+          "—",
+          "Có",
+          "Có"
+        ]
+      },
+      {
+        "label": "Thanh toán trực tuyến",
+        "v": [
+          "—",
+          "—",
+          "Có"
+        ]
+      },
+      {
+        "label": "Bảo hành",
+        "v": [
+          "30 ngày",
+          "30 ngày",
+          "30 ngày"
+        ]
+      }
+    ],
+    "faqTitle": "Câu hỏi về dịch vụ",
+    "faq": [
+      {
+        "q": "Giá trong bảng là giá cuối cùng?",
+        "a": "Đó là giá khởi điểm. Giá chốt sau khi mình nghe nhu cầu và thống nhất phạm vi bằng văn bản."
+      },
+      {
+        "q": "Thanh toán thế nào?",
+        "a": "Cọc 30–50% trước khi bắt đầu, phần còn lại khi bàn giao."
+      },
+      {
+        "q": "Sửa gì sau khi bàn giao?",
+        "a": "Lỗi phát sinh được sửa trong 30 ngày. Thay đổi hoặc tính năng mới được báo giá riêng."
       }
     ]
   },
   "projects": {
     "title": "Dự án",
-    "empty": "Các dự án đã làm sẽ được thêm vào đây."
+    "sub": "Những website mình đã làm: khách cần gì, giải quyết ra sao và kết quả.",
+    "filterAll": "Tất cả",
+    "sample": "Dự án mẫu",
+    "problem": "Vấn đề",
+    "solution": "Giải pháp",
+    "result": "Kết quả",
+    "visit": "Xem website",
+    "similar": "Làm web tương tự",
+    "back": "Tất cả dự án",
+    "clientSays": "Khách nói gì"
   },
   "products": {
     "title": "Sản phẩm có sẵn",
@@ -81,11 +204,14 @@
     "license": "Giấy phép",
     "standard": "Standard (1 website)",
     "extended": "Extended (nhiều website)",
-    "back": "Tất cả sản phẩm"
+    "back": "Tất cả sản phẩm",
+    "sub": "Template và source code dùng ngay, có demo trực tiếp."
   },
   "contact": {
     "title": "Liên hệ",
-    "sub": "Nhắn Zalo hoặc gửi biểu mẫu, mình phản hồi trong giờ làm việc."
+    "sub": "Nhắn Zalo hoặc email, mình phản hồi trong giờ làm việc.",
+    "quoteTitle": "Cần báo giá cho dự án?",
+    "quoteSub": "Gửi mô tả ngắn, mình báo giá và hẹn trao đổi."
   },
   "quote": {
     "title": "Yêu cầu báo giá",
@@ -134,16 +260,11 @@
     "description": "Dịch vụ làm website theo yêu cầu, template và source code có demo trực tiếp."
   },
   "footerLinks": {
-    "reviews": "Đánh giá",
     "faq": "FAQ",
     "license": "Giấy phép",
     "refund": "Hoàn tiền và hỗ trợ",
     "terms": "Điều khoản",
     "privacy": "Bảo mật"
-  },
-  "reviews": {
-    "title": "Đánh giá của khách",
-    "empty": "Phản hồi thật từ khách hàng sẽ được thêm vào đây."
   },
   "faq": {
     "title": "Câu hỏi thường gặp",

@@ -42,11 +42,36 @@
     "ctaSub": "Describe it briefly and I will reply with a quote.",
     "viewAll": "View all products",
     "details": "View details",
-    "perksTitle": "Why work with me"
+    "perksTitle": "Why work with me",
+    "servicesTitle": "What I do",
+    "projectsTitle": "Recent projects",
+    "viewServices": "View all services",
+    "viewProjects": "View all projects"
   },
   "about": {
     "title": "About",
-    "body": "I'm a web developer. I build clean, fast, easy-to-use interfaces. (Add your story, skills and photo here.)"
+    "body": "I'm a web developer. I build clean, fast, easy-to-use interfaces. (Add your story, skills and photo here.)",
+    "stats": {
+      "products": "Products",
+      "projects": "Projects",
+      "support": "Days of support"
+    },
+    "stackTitle": "Tech I use",
+    "timelineTitle": "Journey",
+    "timeline": [
+      {
+        "year": "20XX",
+        "text": "Add your milestone here."
+      },
+      {
+        "year": "20XX",
+        "text": "Add your milestone here."
+      },
+      {
+        "year": "20XX",
+        "text": "Add your milestone here."
+      }
+    ]
   },
   "services": {
     "title": "Web development services",
@@ -54,25 +79,123 @@
     "custom": "Custom quote",
     "items": [
       {
+        "id": "landing",
         "name": "Landing page",
         "desc": "A single page for your product or service, fast and mobile-friendly.",
-        "price": "X VND"
+        "fits": "Individuals, promoting one product or event.",
+        "time": "5–7 days",
+        "includes": [
+          "1 custom-designed page",
+          "Mobile optimized",
+          "Contact form",
+          "Fast loading"
+        ]
       },
       {
+        "id": "business",
         "name": "Business website",
         "desc": "Multiple pages, contact form, basic SEO.",
-        "price": "Y VND"
+        "fits": "Small businesses, studios, clinics, schools.",
+        "time": "2–3 weeks",
+        "includes": [
+          "Up to 8 pages",
+          "Basic SEO",
+          "Contact form",
+          "Basic content management"
+        ]
       },
       {
+        "id": "shop",
         "name": "E-commerce / custom features",
         "desc": "Cart, payments and admin tailored to your needs.",
-        "price": null
+        "fits": "Online stores, or features that do not exist off the shelf.",
+        "time": "3–6 weeks",
+        "includes": [
+          "Cart and payments",
+          "Product and order management",
+          "Custom features on request",
+          "Deployment help"
+        ]
+      }
+    ],
+    "sub": "Pick the closest package and I tailor the rest. The final price is set after a consultation.",
+    "popular": "Popular",
+    "fitsLabel": "Best for",
+    "timeLabel": "Timeline",
+    "includesLabel": "Includes",
+    "pick": "Quote this package",
+    "seeProjects": "See similar projects",
+    "compareTitle": "Quick comparison",
+    "compareRows": [
+      {
+        "label": "Pages",
+        "v": [
+          "1",
+          "Up to 8",
+          "Custom"
+        ]
+      },
+      {
+        "label": "SEO",
+        "v": [
+          "Basic",
+          "Basic",
+          "Custom"
+        ]
+      },
+      {
+        "label": "Content management",
+        "v": [
+          "—",
+          "Yes",
+          "Yes"
+        ]
+      },
+      {
+        "label": "Online payments",
+        "v": [
+          "—",
+          "—",
+          "Yes"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "v": [
+          "30 days",
+          "30 days",
+          "30 days"
+        ]
+      }
+    ],
+    "faqTitle": "Service questions",
+    "faq": [
+      {
+        "q": "Is the listed price final?",
+        "a": "It is a starting price. The final price is set after I hear your needs and we agree the scope in writing."
+      },
+      {
+        "q": "How do I pay?",
+        "a": "A 30–50% deposit before work starts, the rest on handover."
+      },
+      {
+        "q": "What can I change after handover?",
+        "a": "Bugs are fixed within 30 days. Changes or new features are quoted separately."
       }
     ]
   },
   "projects": {
     "title": "Projects",
-    "empty": "Past projects will be added here."
+    "sub": "Websites I have built: what the client needed, how I solved it and the result.",
+    "filterAll": "All",
+    "sample": "Sample project",
+    "problem": "Problem",
+    "solution": "Solution",
+    "result": "Result",
+    "visit": "Visit website",
+    "similar": "Build something similar",
+    "back": "All projects",
+    "clientSays": "What clients say"
   },
   "products": {
     "title": "Ready-made products",
@@ -81,11 +204,14 @@
     "license": "License",
     "standard": "Standard (1 website)",
     "extended": "Extended (multiple websites)",
-    "back": "All products"
+    "back": "All products",
+    "sub": "Ready-made templates and source code, with live demos."
   },
   "contact": {
     "title": "Contact",
-    "sub": "Message me on Zalo or send the form. I reply during working hours."
+    "sub": "Message me on Zalo or email. I reply during working hours.",
+    "quoteTitle": "Need a quote for a project?",
+    "quoteSub": "Send a short description and I will reply with a quote."
   },
   "quote": {
     "title": "Request a quote",
@@ -134,16 +260,11 @@
     "description": "Custom website development, templates and source code with live demos."
   },
   "footerLinks": {
-    "reviews": "Reviews",
     "faq": "FAQ",
     "license": "License",
     "refund": "Refunds and support",
     "terms": "Terms",
     "privacy": "Privacy"
-  },
-  "reviews": {
-    "title": "Customer reviews",
-    "empty": "Real customer feedback will be added here."
   },
   "faq": {
     "title": "FAQ",

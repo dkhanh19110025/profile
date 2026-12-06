@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 type T = {
   name: string; email: string; type: string; types: string[]; budget: string;
@@ -10,6 +10,12 @@ type T = {
 export default function LeadForm({ t, kind }: { t: T; kind: "quote" | "contact" }) {
   const [msg, setMsg] = useState<{ text: string; ok: boolean } | null>(null);
   const [busy, setBusy] = useState(false);
+  // ?type=landing|business|shop chọn sẵn loại website (đọc ở trình duyệt để trang vẫn tĩnh)
+  const [type, setType] = useState(t.types[0]);
+  useEffect(() => {
+    const i = ["landing", "business", "shop"].indexOf(new URLSearchParams(location.search).get("type") ?? "");
+    if (i >= 0) setType(t.types[i]);
+  }, [t.types]);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -46,7 +52,7 @@ export default function LeadForm({ t, kind }: { t: T; kind: "quote" | "contact" 
       {kind === "quote" && (
         <div className="grid gap-5 sm:grid-cols-2">
           {field(t.type, (
-            <select name="projectType" className="input">
+            <select name="projectType" value={type} onChange={(e) => setType(e.target.value)} className="input">
               {t.types.map((x) => <option key={x}>{x}</option>)}
             </select>
           ))}

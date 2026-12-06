@@ -46,7 +46,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
             </div>
             <nav aria-label="Footer" className="grid grid-cols-2 gap-x-10 gap-y-3 text-[15px] md:justify-self-end">
               {(
-                [["reviews", "reviews"], ["faq", "faq"], ["license", "license"], ["refund-support", "refund"], ["terms", "terms"], ["privacy", "privacy"]] as const
+                [["faq", "faq"], ["license", "license"], ["refund-support", "refund"], ["terms", "terms"], ["privacy", "privacy"]] as const
               ).map(([path, key]) => (
                 <Link key={path} href={`/${lang}/${path}`} className="text-muted transition-colors hover:text-accent">
                   {t.footerLinks[key]}

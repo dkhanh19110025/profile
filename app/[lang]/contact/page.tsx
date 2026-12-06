@@ -1,5 +1,5 @@
+import Link from "next/link";
 import Icon from "@/components/Icon";
-import LeadForm from "@/components/LeadForm";
 import PageHeader from "@/components/PageHeader";
 import { pageMeta } from "@/lib/seo";
 import { site } from "@/lib/site";
@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/contact">)
 }
 
 export default async function Contact({ params }: PageProps<"/[lang]/contact">) {
-  const { t } = await load(params);
+  const { lang, t } = await load(params);
   const links = [
     ["Zalo", site.zalo],
     ["Email", `mailto:${site.email}`],
@@ -19,7 +19,7 @@ export default async function Contact({ params }: PageProps<"/[lang]/contact">) 
     ["GitHub", site.github],
   ];
   return (
-    <div className="grid gap-12 lg:grid-cols-[1fr_1.1fr]">
+    <div className="grid gap-12 lg:grid-cols-[1fr_1fr] lg:items-start">
       <div>
         <PageHeader title={t.contact.title} sub={t.contact.sub} />
         <ul className="divide-y divide-line surface px-6">
@@ -33,7 +33,13 @@ export default async function Contact({ params }: PageProps<"/[lang]/contact">) 
           ))}
         </ul>
       </div>
-      <LeadForm t={t.form} kind="contact" />
+      <div className="surface p-8 lg:mt-32">
+        <h2 className="text-3xl">{t.contact.quoteTitle}</h2>
+        <p className="mt-3 text-muted">{t.contact.quoteSub}</p>
+        <Link href={`/${lang}/quote`} className="btn mt-7">
+          {t.nav.quote} <Icon name="arrow" className="size-4" />
+        </Link>
+      </div>
     </div>
   );
 }
